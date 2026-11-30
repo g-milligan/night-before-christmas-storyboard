@@ -37,7 +37,7 @@ ___
 06.b
 A 48 year old shepherd man named Ben is standing holding his shepherd staff in a grassy field. The sheep are moving peacefully in the background. The camera remains stationary. Ben remains still. He is looking past the camera. His expression is peaceful and he has a warm subtle smile. A soft breeze causes his clothing to peacefully rustle in the wind. The camera remains still the whole video. Ben stays in the same spot the whole video. 
 
-A white glowing light slowly fades in illuminating everything in the scene. When Ben sees it, he looks up confused and shields his eyes with one hand and drops his wooden shepherd's staff. His expression is stoic and confused. The white glowing light fades in gradually illuminating everything in the scene. The sky remains dark.
+A white glowing light slowly fades in illuminating everything in the scene. The white light should take a full 5 seconds to fade in. The white light is a peaceful glow and isn't too bright. When Ben sees it, he looks up confused and shields his eyes with one hand and drops his wooden shepherd's staff. His expression is stoic and confused. The white glowing light fades in gradually illuminating everything in the scene. The sky remains dark.
 
 High quality, realistic, cinematic
 
