@@ -32,12 +32,15 @@ A 48 year old shepherd man named Ben is standing holding his shepherd staff in a
 High quality, realistic, cinematic
 
 06.a
-___ 
-
-06.b
 A 48 year old shepherd man named Ben is standing holding his shepherd staff in a grassy field. The sheep are moving peacefully in the background. The camera remains stationary. Ben remains still. He is looking past the camera. His expression is peaceful and he has a warm subtle smile. A soft breeze causes his clothing to peacefully rustle in the wind. The camera remains still the whole video. Ben stays in the same spot the whole video. 
 
 A white glowing light slowly fades in illuminating everything in the scene. The white light should take a full 5 seconds to fade in. The white light is a peaceful glow and isn't too bright. When Ben sees it, he looks up confused and shields his eyes with one hand and drops his wooden shepherd's staff. His expression is stoic and confused. The white glowing light fades in gradually illuminating everything in the scene. The sky remains dark.
+
+High quality, realistic, cinematic
+
+06.b
+A 35 year old shepherd man named Lemuel is standing with his back facing the camera. Lemuel has a black beard. He is standing still watching over a flock of sheep peacefully grazing at night. He keeps facing the same direction the entire video. A white glowing light slowly fades in illuminating everything, the ground, the sheep and Lemuel. The sky remains dark. When Lemuel notices the white light he takes a stumbling surprised step back raising his arm. He never turns to face the camera the entire video.
+
 
 High quality, realistic, cinematic
 
@@ -69,6 +72,11 @@ A 48 year old shepherd man named Ben is standing in a field at night surrounded 
 
 High quality, realistic, cinematic
 
+12.a
+Mid shot of 35 year old Joseph and 16 year old Mary looking down and smiling at baby Jesus. The camera stays still the entire video.
+
+High quality, realistic, cinematic
+
 13
 Mary, a 16 year old woman, Joseph, a 35 year old man and infant newborn baby Jesus are in a manger illuminated by fire-lit lanterns. Mary and Joseph are innocently and joyfully watching their infant son laying in a manger. Baby Jesus squirms slightly as he rests. Mary and Joseph's faces are rosy and tired, but innocently and subtly joyful with great relief and reverent wonder. The camera slowly pushes in closer to Mary, Joseph and Jesus.
 
@@ -81,6 +89,15 @@ High quality, realistic, cinematic
 
 15
 A 48 year old shepherd man named Ben is standing in a field at night surrounded by sheep. A white light is illuminating everything in the scene. In the background there are blurry sheep peacefully grazing. Ben has an expression of innocent wonder and subtle joy. He doesn't know where the light is coming from. He looks up reverently shielding his eyes from the light. He looks up with a subtle and joyful innocent smile watching the sky. Then the white light fades. As the white light fades, the joyful innocent expression on Ben's face relaxes into a peaceful expression of longing. The camera stays close to Ben's face the entire video and the camera stays still.
+
+High quality, realistic, cinematic
+
+15.a + 15.b
+In the first frame, a 48 year old shepherd man looks up at the sky at night. He is surrounded by blurry sheep in the background.  The sheep are peacefully grazing on the grass. The shepherd man is shielding his eyes from a glowing white light. He has an expression of subtle joy and wonder. 
+
+The glowing white light slowly fades out until everything is dark again with the low natural light of night. When the white light fades, the shepherd man slowly lowers his arm to his side. His movements are slow and smooth. A small breeze rustles his long tunic. 
+
+The last frame shows the result of the white light fading away. 
 
 High quality, realistic, cinematic
 
@@ -111,6 +128,11 @@ High quality, realistic, cinematic
 
 22
 A 48 year old shepherd man named Ben is running in a field of short grass at night. The camera stays focused on him running towards the camera while holding his turban on his head. The camera stays at a fixed distance with some shaky movement similar to a handheld camera. Ben's expression is tired but subtly enthusiastic as he runs. 
+
+High quality, realistic, cinematic
+
+22.a
+Show Lemuel running in front of Ben at night in a short grass field. The image should show an extreme wide shot of a profile view of Ben running behind Lemuel at night. Ben is slower than Lemuel so he is far behind Lemuel. They are both running on the same line in the short grass. The lighting should be dark showing their silhouettes in profile. The camera should be 10 feet away from Lemuel and Ben. The night sky has dim stars.
 
 High quality, realistic, cinematic
 
@@ -190,7 +212,7 @@ Mary, a 16 year old woman, Joseph, a 35 year old man and infant newborn baby Jes
 High quality, realistic, cinematic
 
 38
-Close up of the newborn baby Jesus peacefully fussing while laying in a manger. The camera never moves.
+Close up of the newborn baby Jesus peacefully fussing while laying in a manger. His face is contemplative and serene. The camera never moves.
 
 High quality, realistic, cinematic
 
@@ -199,13 +221,25 @@ Close up of Mary and Joseph together. Mary is a 16 year old woman. Joseph is a 3
 
 High quality, realistic, cinematic
 
+39.a
+Show an extreme close up of this baby's hand holding the finger of his Dad. Close up of the baby's hand holding his Dad's finger. The background is blurry. 
+
+High quality, realistic, cinematic
+
 40
 Mid shot of a 48 year old shepherd man with his hand bracing himself against an open doorway. Behind him a 36 year old shepherd man named Lemuel is standing. Ben has a look of subtle radiant and innocent peaceful joy. Lemuel has a look of stoic subtle tearful happy peacefulness. Both men are standing still, not moving at the doorway. The camera remains still and doesn't move the entire video.
 
 High quality, realistic, cinematic
 
+40.a
+In the first frame, a 48 year old shepherd man named Ben is looking inside a modest manger. Behind Ben, a 35 year old shepherd man named Lemuel is looking inside the manger.
+
+The men have expressions of tender love and subtle tenderness. 
+
+The two men then node and turn around and leave walking away from the camera into the night. 
+
 41
-Mid shot of a 48 year old shepherd man named Ben talking in the direction of the camera. He has a welcoming and compassionate demeanor as he calmly and joyfully gesticulates with his hands. Ben is explaining very good news. Behind Ben there are blurry fig trees. It's day time. The camera remains still and doesn't move the entire video.
+Mid shot of a 48 year old shepherd man named Ben talking in the direction of the camera. He has a welcoming and compassionate demeanor as he calmly and joyfully gesticulates with his hands. Ben is explaining very good news. Behind Ben there are blurry fig trees. It's day time. The camera remains still and doesn't move the entire video. Ben is saying, "And suddenly there was with the angel a multitude of the heavenly host praising God and saying: Glory to God in the highest, And on earth peace, goodwill toward men."
 
 High quality, realistic, cinematic
 
@@ -215,7 +249,8 @@ Close up of the face of a humble old woman. She is intently listening and slowly
 High quality, realistic, cinematic
 
 43
-Mid shot of a 43 year old shepherd man named Lemuel talking in the direction of the camera. He is looking down at the camera and talking gently with a welcoming and compassionate demeanor. Ben is explaining very good news. Behind Ben there are blurry fig trees. It's day time. The camera remains still and doesn't move the entire video.
+Mid shot of a 43 year old shepherd man named Lemuel talking in the direction of the camera. He is looking down at the camera and talking gently with a welcoming and compassionate demeanor. Ben is explaining very good news. His eyebrows remain relaxed. Behind Ben there are blurry fig trees. It's day time. The camera remains still and doesn't move the entire video. Lemuel is saying, "Glory to God in the highest, And on earth peace, goodwill toward men."
+
 
 High quality, realistic, cinematic
 
@@ -225,7 +260,8 @@ Close up of the face of a shy 8 year old boy holding a baby lamb. He is intently
 High quality, realistic, cinematic
 
 45
-Mid shot of a 48 year old shepherd man named Ben talking in the direction of the camera. He has a welcoming and compassionate demeanor as he calmly and joyfully gesticulates with his hands. Ben is explaining very good news. Behind Ben there are blurry fig trees. It's day time. The camera remains still and doesn't move the entire video.
+Mid shot of a 48 year old shepherd man named Ben talking in the direction of the camera. He has a welcoming and compassionate demeanor as he calmly and joyfully gesticulates with his hands. Ben is explaining very good news. Behind Ben there are blurry fig trees. It's day time. The camera remains still and doesn't move the entire video. Ben is saying, "suddenly there was with the angel a multitude of the heavenly host praising God"
+
 
 High quality, realistic, cinematic
 
@@ -235,7 +271,7 @@ Close up of the face of a 45 year old man. He is intently listening and rubbing 
 High quality, realistic, cinematic
 
 47
-Mid shot of a 43 year old shepherd man named Lemuel talking in the direction of the camera. He is looking towards the camera and talking with a friendly welcoming and compassionate demeanor. Ben is explaining very good news. Behind Ben there are blurry fig trees. It's day time. The camera remains still and doesn't move the entire video.
+Mid shot of a 43 year old shepherd man named Lemuel talking in the direction of the camera. He is looking towards the camera and talking with a friendly welcoming and compassionate demeanor. Ben is explaining very good news. Behind Ben there are blurry fig trees. It's day time. The camera remains still and doesn't move the entire video. Lemuel is saying, "Glory to God in the highest, And on earth peace, goodwill toward men."
 
 High quality, realistic, cinematic
 
